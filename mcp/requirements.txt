@@ -1,0 +1,6 @@
+dotenv==0.9.9
+langchain_openai==0.3.18
+langchain_mcp_adapters==0.1.4
+langgraph==0.4.7
+loguru==0.7.3
+mcp==1.9.2

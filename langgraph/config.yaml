@@ -1,0 +1,17 @@
+openai_token: "your_openai_token_here"
+model_name: "gpt-4o-mini"
+model_temperature: 0.2
+zendesk_api_token: "your_zendesk_api_token_here"
+zendesk_user_email: "your_zendesk_user_email_here"
+zendesk_subdomain: "https://support.Engineeringstandard.com"
+zendesk_htmls_path: "./../../zendesk_htmls"
+language: "en-us"
+chunk_size: 2000
+overlap_size: 500
+vector_db_path: "./../../vector_db_resources"
+collection_name: "Engineeringstandard_zendesk"
+top_k: 5
+GUARDRAIL_ID: "guardrail_id"
+GUARDRAIL_VERSION: "3"
+MCP_SERVER_URL: "http://0.0.0.0:8001/mcp"
+TRANSPORT: "streamable_http"
